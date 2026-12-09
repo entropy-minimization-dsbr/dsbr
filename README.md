@@ -49,6 +49,8 @@ Requirements: Python 3 and PyTorch.
 
 [`Domainbed/`](Domainbed/) contains the full experiment code in [DomainBed](https://github.com/facebookresearch/DomainBed) format: dataset loaders, pre-training, test-time adaptation with DSBR and baselines (Tent, SAR, DeYO, COME, ROID), and hyperparameter sweeps. See [`Domainbed/README.md`](Domainbed/README.md) for setup and run instructions.
 
+We thank the authors of [DomainBed](https://github.com/facebookresearch/DomainBed) and [Tent](https://github.com/DequanWang/tent) for providing the source code for domain generalization and test-time adaptation baselines and algorithms.
+
 ## Citation
 
 ```bibtex
