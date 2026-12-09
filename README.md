@@ -45,7 +45,9 @@ outputs = dsbr_model(inputs)  # now it infers and adapts!
 
 Requirements: Python 3 and PyTorch.
 
-The full experiment code (datasets, models, baselines) will be added to this repository.
+## Full experiment code
+
+[`Domainbed/`](Domainbed/) contains the full experiment code in [DomainBed](https://github.com/facebookresearch/DomainBed) format: dataset loaders, pre-training, test-time adaptation with DSBR and baselines (Tent, SAR, DeYO, COME, ROID), and hyperparameter sweeps. See [`Domainbed/README.md`](Domainbed/README.md) for setup and run instructions.
 
 ## Citation
 
