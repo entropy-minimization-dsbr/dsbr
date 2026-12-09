@@ -1,7 +1,7 @@
 # DSBR: Distribution Shift Bias Reduction for test-time adaptation.
 #
 # Adapted from Tent (https://github.com/DequanWang/tent),
-# Copyright (c) 2021 Dequan Wang and Evan Shelhamer, released under the MIT License.
+# Copyright (c) 2021 Dequan Wang and Evan Shelhamer, MIT License (see LICENSE-tent).
 # The DSBR edits re-weight each sample's entropy by the inverse frequency of its
 # predicted class, so every predicted class contributes equally to the loss.
 

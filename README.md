@@ -58,7 +58,3 @@ The full experiment code (datasets, models, baselines) will be added to this rep
   url       = {https://openreview.net/forum?id=n0LfI4MJNe}
 }
 ```
-
-## Acknowledgements
-
-`dsbr.py` is adapted from [Tent](https://github.com/DequanWang/tent) (Wang et al., ICLR 2021), released under the MIT License; see `LICENSE-tent`.
