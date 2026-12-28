@@ -366,7 +366,3 @@ uv run study.py --collect --study_dir output/hyperparameter_studies/cam
 ```
 
 ---
-
-## License
-
-This source code is released under the MIT license — see [LICENSE](LICENSE).
